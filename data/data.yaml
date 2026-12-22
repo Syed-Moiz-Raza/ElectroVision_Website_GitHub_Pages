@@ -1,0 +1,25 @@
+path: E:/New folder/7th semester/AI/Project/Components Model.v9-v8.yolov12
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 18
+names:
+  0: Battery
+  1: Capacitor
+  2: Diode
+  3: Fuse
+  4: IC
+  5: Inductor
+  6: LDR
+  7: LED
+  8: Photodiode
+  9: Potentiometer
+  10: Resistor
+  11: Speaker
+  12: Switch
+  13: Thermistor
+  14: Transformator
+  15: Transistor
+  16: Trimpot
+  17: Varco

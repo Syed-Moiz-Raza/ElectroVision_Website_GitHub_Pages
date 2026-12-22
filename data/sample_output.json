@@ -1,0 +1,211 @@
+{
+    "model": "YOLO11n Electronics Component Detector",
+    "model_input_size": [
+        320,
+        320
+    ],
+    "confidence_threshold": 0.25,
+    "coordinate_format": "xyxy (pixel coordinates in original image)",
+    "images": [
+        {
+            "image": "P_20250419_085532_jpg.rf.1f8749aa8a36b9bb9776ec5ae1ab0d7e.jpg",
+            "image_size": {
+                "width": 640,
+                "height": 640
+            },
+            "detections": [
+                {
+                    "class_id": 0,
+                    "class_name": "Battery",
+                    "confidence": 0.9447,
+                    "bbox_xyxy": [
+                        171.15,
+                        76.18,
+                        411.92,
+                        436.92
+                    ]
+                }
+            ]
+        },
+        {
+            "image": "nubvt_png.rf.3e73d5f2f4bdf436830b0917e768a6b7.jpg",
+            "image_size": {
+                "width": 640,
+                "height": 640
+            },
+            "detections": [
+                {
+                    "class_id": 1,
+                    "class_name": "Capacitor",
+                    "confidence": 0.9198,
+                    "bbox_xyxy": [
+                        85.86,
+                        67.21,
+                        575.91,
+                        563.08
+                    ]
+                }
+            ]
+        },
+        {
+            "image": "oijpb_png.rf.ba91b1caee950f4508767373a3668ba7.jpg",
+            "image_size": {
+                "width": 640,
+                "height": 640
+            },
+            "detections": [
+                {
+                    "class_id": 2,
+                    "class_name": "Diode",
+                    "confidence": 0.9339,
+                    "bbox_xyxy": [
+                        241.31,
+                        208.62,
+                        405.74,
+                        372.75
+                    ]
+                }
+            ]
+        },
+        {
+            "image": "bdzgj_png.rf.14da1fcc329caa8b822c2a4fb0f6da03.jpg",
+            "image_size": {
+                "width": 640,
+                "height": 640
+            },
+            "detections": [
+                {
+                    "class_id": 4,
+                    "class_name": "IC",
+                    "confidence": 0.9262,
+                    "bbox_xyxy": [
+                        92.56,
+                        53.23,
+                        501.21,
+                        576.56
+                    ]
+                }
+            ]
+        },
+        {
+            "image": "5-1-_png.rf.302ef09c6cfc20195b7dd916327d0c86.jpg",
+            "image_size": {
+                "width": 640,
+                "height": 640
+            },
+            "detections": [
+                {
+                    "class_id": 5,
+                    "class_name": "Inductor",
+                    "confidence": 0.9662,
+                    "bbox_xyxy": [
+                        104.81,
+                        2.11,
+                        496.49,
+                        614.84
+                    ]
+                }
+            ]
+        },
+        {
+            "image": "6-130-_png.rf.7a52e5d32e4abfa825baba68e2a105eb.jpg",
+            "image_size": {
+                "width": 640,
+                "height": 640
+            },
+            "detections": [
+                {
+                    "class_id": 6,
+                    "class_name": "LDR",
+                    "confidence": 0.9459,
+                    "bbox_xyxy": [
+                        447.35,
+                        106.33,
+                        640.0,
+                        342.77
+                    ]
+                }
+            ]
+        },
+        {
+            "image": "7-122-_png.rf.ea6af3dae20bef49aefd89e919ff23b4.jpg",
+            "image_size": {
+                "width": 640,
+                "height": 640
+            },
+            "detections": [
+                {
+                    "class_id": 7,
+                    "class_name": "LED",
+                    "confidence": 0.9023,
+                    "bbox_xyxy": [
+                        306.92,
+                        66.17,
+                        499.59,
+                        286.77
+                    ]
+                }
+            ]
+        },
+        {
+            "image": "12-1-_png.rf.1a3622c15ddd6a37cdf91111a63e1176.jpg",
+            "image_size": {
+                "width": 640,
+                "height": 640
+            },
+            "detections": [
+                {
+                    "class_id": 8,
+                    "class_name": "Photodiode",
+                    "confidence": 0.9272,
+                    "bbox_xyxy": [
+                        164.12,
+                        44.18,
+                        336.47,
+                        280.27
+                    ]
+                }
+            ]
+        },
+        {
+            "image": "8-115-_png.rf.c14a9d7c71580556008305658c8f1f35.jpg",
+            "image_size": {
+                "width": 640,
+                "height": 640
+            },
+            "detections": [
+                {
+                    "class_id": 9,
+                    "class_name": "Potentiometer",
+                    "confidence": 0.9306,
+                    "bbox_xyxy": [
+                        212.97,
+                        110.97,
+                        535.7,
+                        492.27
+                    ]
+                }
+            ]
+        },
+        {
+            "image": "11-132-_png.rf.92257d679a46f33149ba43fcac53d36d.jpg",
+            "image_size": {
+                "width": 640,
+                "height": 640
+            },
+            "detections": [
+                {
+                    "class_id": 12,
+                    "class_name": "Switch",
+                    "confidence": 0.9399,
+                    "bbox_xyxy": [
+                        196.08,
+                        139.9,
+                        451.41,
+                        457.55
+                    ]
+                }
+            ]
+        }
+    ]
+}
